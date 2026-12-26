@@ -1,13 +1,15 @@
-# File Butler
+# 갈피(GALPI)
+
+**Guided Access to Local & Personal Intelligence**
 
 바탕화면과 다운로드 폴더에서 업무 파일을 찾고, 미리 보고, 정리하는 Mac용 앱입니다.
 
-**[최신 버전 다운로드](https://github.com/donfoget-svg/file-butler-releases/releases/latest)** · Apple Silicon(M 시리즈) · macOS 14 이상
+**[최신 버전 다운로드](https://github.com/donfoget-svg/galpi-releases/releases/latest)** · Apple Silicon(M 시리즈) · macOS 14 이상
 
 ### 처음 설치하기
 
-1. 최신 릴리스의 Assets에서 `File-Butler-버전-arm64.zip`을 받으세요. GitHub가 자동 생성하는 Source code 압축 파일에는 이 안내만 들어 있습니다.
-2. ZIP을 풀고 File Butler를 응용 프로그램 폴더에 옮기세요. 기존 0.2 사용자는 메뉴 막대에서 기존 앱을 종료하고 교체해 주세요.
+1. 최신 릴리스의 Assets에서 `GALPI-버전-arm64.zip`을 받으세요. 0.3.0까지는 파일명이 `File-Butler`로 시작합니다. GitHub가 자동 생성하는 Source code 압축 파일에는 이 안내만 들어 있습니다.
+2. ZIP을 풀고 갈피(GALPI)를 응용 프로그램 폴더에 옮기세요. 기존 File Butler 0.3 사용자는 메뉴 막대에서 ‘업데이트 확인…’을 선택하세요. 이전 버전을 직접 교체할 때는 먼저 앱을 종료하세요.
 3. Apple Developer ID 서명과 Apple 공증이 없는 시험 배포판입니다. macOS에서 실행을 제한할 수 있습니다. 출처가 불확실하거나 회사 보안 정책이 금지한 경우 실행하지 마세요. [Apple의 앱 열기 안내](https://support.apple.com/ko-kr/102445)를 참고하세요.
 4. 화면 오른쪽 아래 구체를 누르거나 ⌥⌘F를 누르고 검색할 폴더를 선택하세요. 파일을 이동하기 전 대상 목록과 목적지를 확인하세요.
 
